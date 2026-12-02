@@ -1,0 +1,15 @@
+streamlit>=1.30.0
+streamlit-audiorecorder
+groq
+python-dotenv
+pandas
+pydub
+reportlab
+qrcode[pil]
+deep-translator
+faster-whisper
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+altair
+pypdf
+pymupdf
